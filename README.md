@@ -66,7 +66,7 @@ conditional branches, e.g. the evaluation retry loop back to
 `generate_key_points`):
 
 <p align="center">
-  <img src="docs/images/langgraph-studio-slide-workflow.png" alt="slide-workflow graph in LangSmith Studio" width="420">
+  <img src="docs/images/langgraph-studio-slide-workflow.png" alt="slide-workflow graph in LangSmith Studio" width="640">
 </p>
 
 ---
