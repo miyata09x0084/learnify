@@ -61,6 +61,14 @@ retries up to 3× before giving up. Each node update streams back
 to the UI via SSE — the user sees progress in real time.
 [`slide_workflow.py`](backend/app/agents/slide_workflow.py)
 
+The same graph as rendered by LangSmith Studio (dashed edges are
+conditional branches, e.g. the evaluation retry loop back to
+`generate_key_points`):
+
+<p align="center">
+  <img src="docs/images/langgraph-studio-slide-workflow.png" alt="slide-workflow graph in LangSmith Studio" width="640">
+</p>
+
 ---
 
 ## Tech Stack
