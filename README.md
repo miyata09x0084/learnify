@@ -61,6 +61,11 @@ retries up to 3× before giving up. Each node update streams back
 to the UI via SSE — the user sees progress in real time.
 [`slide_workflow.py`](backend/app/agents/slide_workflow.py)
 
+![LangGraph Studio: the evaluate node's output (score, feedback, subscores) during a local debug run](docs/images/langgraph-studio-evaluate.jpg)
+*Debugging locally in LangGraph Studio — the self-evaluation node
+returns a score, written feedback and per-criterion subscores
+before the workflow moves on to save and render.*
+
 ---
 
 ## Tech Stack
